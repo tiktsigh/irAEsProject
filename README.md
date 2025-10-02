@@ -52,10 +52,10 @@ This dataset includes samples from five distinct groups:
 ---
 
 ### Dataset 4: GSE253720  
-This dataset includes samples from ... distinct groups:  
-- **...**: ... .
-- **...**: ... .
-- **...**: ... . 
+This dataset includes samples from three distinct groups:  
+- **CPI Colitis**: Patients treated with CPI who experienced irAE-associated colitis.
+- **Ulcerative Colitis(UC)**: Patients with Ulcerative Colitis.
+- **Healthy Control(HC)**: Healthy individuals with no treatment and no colitis.
 
 ---
 
